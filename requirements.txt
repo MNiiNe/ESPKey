@@ -1,0 +1,7 @@
+pyserial
+pyautogui
+pycaw
+comtypes
+psutil
+pystray
+Pillow
